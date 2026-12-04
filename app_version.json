@@ -1,6 +1,6 @@
 {
-  "versionCode": 4,
-  "versionName": "1.4",
-  "url": "https://aka.doubaocdn.com/s/p7rCO2seUf",
-  "notes": "1.4：轮询压到 12 秒，另加每 60 秒的系统定时兜底，被系统冻住时也能按时拉取。"
+  "versionCode": 5,
+  "versionName": "1.5",
+  "url": "https://aka.doubaocdn.com/s/PFgqOg629z",
+  "notes": "1.5：更新按钮移到右下角不再挡刷新；页面数据改由 App 内部直接取，不再依赖第三方代理，加载更快更稳。"
 }
